@@ -75,7 +75,7 @@ sequenceDiagram
 > 
 > You can do the diagrams with any program, but perhaps the easiest and the best way to do diagrams is the [Mermaid](https://github.com/mermaid-js/mermaid#sequence-diagram-docs---live-editor) syntax that is now implemented in [GitHub](https://github.blog/2022-02-14-include-diagrams-markdown-files-mermaid/) Markdown pages!  
 
-# Solution!
+### Solution!
 ```mermaid
 sequenceDiagram
 	participant browser
@@ -116,7 +116,7 @@ sequenceDiagram
 ## Exercise 0.5: Single page app diagram
 > Create a diagram depicting the situation where the user goes to the single-page app version of the notes app at https://studies.cs.helsinki.fi/exampleapp/spa.
 
-# Solution!
+### Solution!
 ```mermaid
 sequenceDiagram
 	participant browser
@@ -152,7 +152,7 @@ sequenceDiagram
 >
 > This was the last exercise, and it's time to push your answers to GitHub and mark the exercises as done in the [submission system](https://studies.cs.helsinki.fi/stats/courses/fullstackopen).
 
-# Solution!
+### Solution!
 ```mermaid
 sequenceDiagram
 	participant browser
